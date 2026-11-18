@@ -1,0 +1,19 @@
+HOMEWORK 6: HASH MAPS & TREES
+
+PART 2 — Planting the seeds
+a. NodeType has SCHOOL (the overall School of Engineering), PROGAM (an engineering program; this spelling is in the starter code), and FACULTY (an individual professor).
+b. A node is a leaf when its children list is empty.
+c. Height is the number of edges on the longest downward path from that node to a leaf. A leaf has height 0.
+d. Depth is the number of edges from the root to the node. The root has depth 0.
+e. Start at the root, compare its name to the target last name, and recursively search each child until a match is found or all nodes have been visited (depth-first search).
+
+PART 3 — Department meeting
+a. faculty_dict is a Python dictionary (hash map). Keys are professor last-name strings; values are Professor objects. Access a professor using faculty_dict["Chen"] or safely with faculty_dict.get("Chen").
+b. program_structure is a TreeNode representing the root of a tree. Its descendants represent engineering programs and professors.
+c. df is a pandas DataFrame containing the rows and columns of faculty_list.xlsx: FirstName, LastName, Program, Rank, and Office. The lambda function takes one row x and calls self.add_prof(x, faculty_dict); apply(..., axis=1) performs that action once per row.
+
+PART 4 — Office hours now in session
+a. self.faculty is a dictionary mapping professor last names to their Professor objects.
+b. self.root is a TreeNode. Every TreeNode stores its children, so following child references from the root provides access to the entire tree.
+c. draw_tree() uses pre-order depth-first traversal: it draws the current node before recursively drawing each child subtree.
+d. run() initializes user_text as an empty string. KEYDOWN events append event.unicode to it (or remove a character on Backspace). When Return is pressed, run() calls draw_screen(), then passes user_text.strip().capitalize() to show_info(). show_info() uses the dictionary to retrieve the Professor and displays its formatted details, or an error if missing. Finally run() resets user_text.
