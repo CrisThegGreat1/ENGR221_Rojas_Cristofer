@@ -1,0 +1,1339 @@
+[
+  {
+    "platform": "Laptops",
+    "category": "CPUs",
+    "name": "Intel Core i5-1235U",
+    "specs": {
+      "Cores": "10",
+      "Threads": "12",
+      "Core layout": "2 P + 8 E",
+      "Base P / E": "1.3 / 0.9 GHz",
+      "Peak P / E": "4.4 / 3.3 GHz",
+      "Cache": "12 MB",
+      "Graphics": "Iris Xe with dual-channel memory"
+    },
+    "source": "https://psref.lenovo.com/syspool/Sys/PDF/ThinkPad/ThinkPad_T14_Gen_3_Intel/ThinkPad_T14_Gen_3_Intel_Spec.pdf",
+    "context": "ThinkPad T14 Gen 3 (Intel) option"
+  },
+  {
+    "platform": "Laptops",
+    "category": "CPUs",
+    "name": "Intel Core i5-1240P",
+    "specs": {
+      "Cores": "12",
+      "Threads": "16",
+      "Core layout": "4 P + 8 E",
+      "Base P / E": "1.7 / 1.2 GHz",
+      "Peak P / E": "4.4 / 3.3 GHz",
+      "Cache": "12 MB",
+      "Graphics": "Iris Xe with dual-channel memory"
+    },
+    "source": "https://psref.lenovo.com/syspool/Sys/PDF/ThinkPad/ThinkPad_T14_Gen_3_Intel/ThinkPad_T14_Gen_3_Intel_Spec.pdf",
+    "context": "ThinkPad T14 Gen 3 (Intel) option"
+  },
+  {
+    "platform": "Laptops",
+    "category": "CPUs",
+    "name": "Intel Core i5-1245U",
+    "specs": {
+      "Cores": "10",
+      "Threads": "12",
+      "Core layout": "2 P + 8 E",
+      "Base P / E": "1.6 / 1.2 GHz",
+      "Peak P / E": "4.4 / 3.3 GHz",
+      "Cache": "12 MB",
+      "Graphics": "Iris Xe with dual-channel memory"
+    },
+    "source": "https://psref.lenovo.com/syspool/Sys/PDF/ThinkPad/ThinkPad_T14_Gen_3_Intel/ThinkPad_T14_Gen_3_Intel_Spec.pdf",
+    "context": "ThinkPad T14 Gen 3 (Intel) option"
+  },
+  {
+    "platform": "Laptops",
+    "category": "CPUs",
+    "name": "Intel Core i5-1250P",
+    "specs": {
+      "Cores": "12",
+      "Threads": "16",
+      "Core layout": "4 P + 8 E",
+      "Base P / E": "1.7 / 1.2 GHz",
+      "Peak P / E": "4.4 / 3.3 GHz",
+      "Cache": "12 MB",
+      "Graphics": "Iris Xe with dual-channel memory"
+    },
+    "source": "https://psref.lenovo.com/syspool/Sys/PDF/ThinkPad/ThinkPad_T14_Gen_3_Intel/ThinkPad_T14_Gen_3_Intel_Spec.pdf",
+    "context": "ThinkPad T14 Gen 3 (Intel) option"
+  },
+  {
+    "platform": "Laptops",
+    "category": "CPUs",
+    "name": "Intel Core i7-1255U",
+    "specs": {
+      "Cores": "10",
+      "Threads": "12",
+      "Core layout": "2 P + 8 E",
+      "Base P / E": "1.7 / 1.2 GHz",
+      "Peak P / E": "4.7 / 3.5 GHz",
+      "Cache": "12 MB",
+      "Graphics": "Iris Xe with dual-channel memory"
+    },
+    "source": "https://psref.lenovo.com/syspool/Sys/PDF/ThinkPad/ThinkPad_T14_Gen_3_Intel/ThinkPad_T14_Gen_3_Intel_Spec.pdf",
+    "context": "ThinkPad T14 Gen 3 (Intel) option"
+  },
+  {
+    "platform": "Laptops",
+    "category": "CPUs",
+    "name": "Intel Core i7-1260P",
+    "specs": {
+      "Cores": "12",
+      "Threads": "16",
+      "Core layout": "4 P + 8 E",
+      "Base P / E": "2.1 / 1.5 GHz",
+      "Peak P / E": "4.7 / 3.4 GHz",
+      "Cache": "18 MB",
+      "Graphics": "Iris Xe with dual-channel memory"
+    },
+    "source": "https://psref.lenovo.com/syspool/Sys/PDF/ThinkPad/ThinkPad_T14_Gen_3_Intel/ThinkPad_T14_Gen_3_Intel_Spec.pdf",
+    "context": "ThinkPad T14 Gen 3 (Intel) option"
+  },
+  {
+    "platform": "Laptops",
+    "category": "CPUs",
+    "name": "Intel Core i7-1265U",
+    "specs": {
+      "Cores": "10",
+      "Threads": "12",
+      "Core layout": "2 P + 8 E",
+      "Base P / E": "1.8 / 1.3 GHz",
+      "Peak P / E": "4.8 / 3.6 GHz",
+      "Cache": "12 MB",
+      "Graphics": "Iris Xe with dual-channel memory"
+    },
+    "source": "https://psref.lenovo.com/syspool/Sys/PDF/ThinkPad/ThinkPad_T14_Gen_3_Intel/ThinkPad_T14_Gen_3_Intel_Spec.pdf",
+    "context": "ThinkPad T14 Gen 3 (Intel) option"
+  },
+  {
+    "platform": "Laptops",
+    "category": "CPUs",
+    "name": "Intel Core i7-1270P",
+    "specs": {
+      "Cores": "12",
+      "Threads": "16",
+      "Core layout": "4 P + 8 E",
+      "Base P / E": "2.2 / 1.6 GHz",
+      "Peak P / E": "4.8 / 3.5 GHz",
+      "Cache": "18 MB",
+      "Graphics": "Iris Xe with dual-channel memory"
+    },
+    "source": "https://psref.lenovo.com/syspool/Sys/PDF/ThinkPad/ThinkPad_T14_Gen_3_Intel/ThinkPad_T14_Gen_3_Intel_Spec.pdf",
+    "context": "ThinkPad T14 Gen 3 (Intel) option"
+  },
+  {
+    "platform": "Laptops",
+    "category": "CPUs",
+    "name": "Intel Core i7-1280P",
+    "specs": {
+      "Cores": "14",
+      "Threads": "20",
+      "Core layout": "6 P + 8 E",
+      "Base P / E": "1.8 / 1.3 GHz",
+      "Peak P / E": "4.8 / 3.6 GHz",
+      "Cache": "24 MB",
+      "Graphics": "Iris Xe with dual-channel memory"
+    },
+    "source": "https://psref.lenovo.com/syspool/Sys/PDF/ThinkPad/ThinkPad_T14_Gen_3_Intel/ThinkPad_T14_Gen_3_Intel_Spec.pdf",
+    "context": "ThinkPad T14 Gen 3 (Intel) option"
+  },
+  {
+    "platform": "Desktops",
+    "category": "CPUs",
+    "name": "Intel Core i3-13100",
+    "specs": {
+      "Cores": "4",
+      "Threads": "8",
+      "Core layout": "4 P + 0 E",
+      "Max turbo": "4.5 GHz",
+      "Smart Cache": "12 MB",
+      "Graphics": "Intel UHD 730",
+      "Socket": "LGA1700"
+    },
+    "source": "https://psref.lenovo.com/syspool/Sys/PDF/ThinkStation/ThinkStation_P3_Tower/ThinkStation_P3_Tower_Spec.pdf",
+    "context": "ThinkStation P3 Tower option"
+  },
+  {
+    "platform": "Desktops",
+    "category": "CPUs",
+    "name": "Intel Core i5-13400",
+    "specs": {
+      "Cores": "10",
+      "Threads": "16",
+      "Core layout": "6 P + 4 E",
+      "Max turbo": "4.6 GHz",
+      "Smart Cache": "20 MB",
+      "Graphics": "Intel UHD 730",
+      "Socket": "LGA1700"
+    },
+    "source": "https://psref.lenovo.com/syspool/Sys/PDF/ThinkStation/ThinkStation_P3_Tower/ThinkStation_P3_Tower_Spec.pdf",
+    "context": "ThinkStation P3 Tower option"
+  },
+  {
+    "platform": "Desktops",
+    "category": "CPUs",
+    "name": "Intel Core i5-13500",
+    "specs": {
+      "Cores": "14",
+      "Threads": "20",
+      "Core layout": "6 P + 8 E",
+      "Max turbo": "4.8 GHz",
+      "Smart Cache": "24 MB",
+      "Graphics": "Intel UHD 770",
+      "Socket": "LGA1700"
+    },
+    "source": "https://psref.lenovo.com/syspool/Sys/PDF/ThinkStation/ThinkStation_P3_Tower/ThinkStation_P3_Tower_Spec.pdf",
+    "context": "ThinkStation P3 Tower option"
+  },
+  {
+    "platform": "Desktops",
+    "category": "CPUs",
+    "name": "Intel Core i7-13700",
+    "specs": {
+      "Cores": "16",
+      "Threads": "24",
+      "Core layout": "8 P + 8 E",
+      "Max turbo": "5.2 GHz",
+      "Smart Cache": "30 MB",
+      "Graphics": "Intel UHD 770",
+      "Socket": "LGA1700"
+    },
+    "source": "https://psref.lenovo.com/syspool/Sys/PDF/ThinkStation/ThinkStation_P3_Tower/ThinkStation_P3_Tower_Spec.pdf",
+    "context": "ThinkStation P3 Tower option"
+  },
+  {
+    "platform": "Desktops",
+    "category": "CPUs",
+    "name": "Intel Core i9-13900K",
+    "specs": {
+      "Cores": "24",
+      "Threads": "32",
+      "Core layout": "8 P + 16 E",
+      "Max turbo": "5.8 GHz",
+      "Smart Cache": "36 MB",
+      "Graphics": "Intel UHD 770",
+      "Socket": "LGA1700"
+    },
+    "source": "https://psref.lenovo.com/syspool/Sys/PDF/ThinkStation/ThinkStation_P3_Tower/ThinkStation_P3_Tower_Spec.pdf",
+    "context": "ThinkStation P3 Tower option"
+  },
+  {
+    "platform": "Desktops",
+    "category": "CPUs",
+    "name": "Intel Core i5-14400",
+    "specs": {
+      "Cores": "10",
+      "Threads": "16",
+      "Core layout": "6 P + 4 E",
+      "Max turbo": "4.7 GHz",
+      "Smart Cache": "20 MB",
+      "Graphics": "Intel UHD 730",
+      "Socket": "LGA1700"
+    },
+    "source": "https://psref.lenovo.com/syspool/Sys/PDF/ThinkStation/ThinkStation_P3_Tower/ThinkStation_P3_Tower_Spec.pdf",
+    "context": "ThinkStation P3 Tower option"
+  },
+  {
+    "platform": "Desktops",
+    "category": "CPUs",
+    "name": "Intel Core i7-14700K",
+    "specs": {
+      "Cores": "20",
+      "Threads": "28",
+      "Core layout": "8 P + 12 E",
+      "Max turbo": "5.6 GHz",
+      "Smart Cache": "33 MB",
+      "Graphics": "Intel UHD 770",
+      "Socket": "LGA1700"
+    },
+    "source": "https://psref.lenovo.com/syspool/Sys/PDF/ThinkStation/ThinkStation_P3_Tower/ThinkStation_P3_Tower_Spec.pdf",
+    "context": "ThinkStation P3 Tower option"
+  },
+  {
+    "platform": "Desktops",
+    "category": "CPUs",
+    "name": "Intel Core i9-14900K",
+    "specs": {
+      "Cores": "24",
+      "Threads": "32",
+      "Core layout": "8 P + 16 E",
+      "Max turbo": "6 GHz",
+      "Smart Cache": "36 MB",
+      "Graphics": "Intel UHD 770",
+      "Socket": "LGA1700"
+    },
+    "source": "https://psref.lenovo.com/syspool/Sys/PDF/ThinkStation/ThinkStation_P3_Tower/ThinkStation_P3_Tower_Spec.pdf",
+    "context": "ThinkStation P3 Tower option"
+  },
+  {
+    "platform": "Laptops",
+    "category": "CPUs",
+    "name": "Intel Core Ultra X7 358H",
+    "specs": {
+      "Cores": "16 (4 P, 8 E, 4 low-power E)",
+      "Threads": "16",
+      "Max turbo": "4.8 GHz",
+      "Cache": "18 MB",
+      "Base / maximum turbo power": "25 W / 80 W",
+      "Graphics": "Intel Arc B390",
+      "Process": "Intel 18A",
+      "Maximum memory": "96 GB",
+      "Memory support": "Up to LPDDR5X-9600, two channels"
+    },
+    "source": "https://www.intel.com/content/www/us/en/products/sku/245527/intel-core-ultra-x7-processor-358h-18m-cache-up-to-4-80-ghz/specifications.html",
+    "context": "Manufacturer specifications"
+  },
+  {
+    "platform": "Laptops",
+    "category": "GPUs",
+    "name": "Intel Arc B390",
+    "specs": {
+      "Xe cores": "12",
+      "Peak INT8": "122 TOPS",
+      "Memory": "Shared system memory",
+      "Integration": "Core Ultra X7 358H"
+    },
+    "source": "https://www.intel.com/content/www/us/en/products/sku/245527/intel-core-ultra-x7-processor-358h-18m-cache-up-to-4-80-ghz/specifications.html",
+    "context": "Manufacturer specifications"
+  },
+  {
+    "platform": "Desktops",
+    "category": "CPUs",
+    "name": "AMD Ryzen 5 7600",
+    "specs": {
+      "Cores": "6",
+      "Threads": "12",
+      "Base clock": "3.8 GHz",
+      "Max boost": "5.1 GHz",
+      "L2 / L3 cache": "6 / 32 MB",
+      "TDP": "65 W",
+      "Socket": "AM5"
+    },
+    "source": "https://www.amd.com/en/products/processors/laptop/ryzen/7000-series/amd-ryzen-5-7600.html",
+    "context": "Manufacturer specifications"
+  },
+  {
+    "platform": "Desktops",
+    "category": "GPUs",
+    "name": "NVIDIA RTX A2000 12GB",
+    "specs": {
+      "Video memory": "12 GB GDDR6",
+      "Board power": "70 W",
+      "Outputs": "4 × miniDP 1.4a",
+      "Slot width": "2"
+    },
+    "source": "https://psref.lenovo.com/syspool/Sys/PDF/ThinkStation/ThinkStation_P3_Tower/ThinkStation_P3_Tower_Spec.pdf",
+    "context": "ThinkStation P3 Tower option"
+  },
+  {
+    "platform": "Desktops",
+    "category": "GPUs",
+    "name": "NVIDIA RTX 4000 Ada Generation",
+    "specs": {
+      "Video memory": "20 GB GDDR6",
+      "Board power": "130 W",
+      "Outputs": "4 × DP 1.4a",
+      "Slot width": "1"
+    },
+    "source": "https://psref.lenovo.com/syspool/Sys/PDF/ThinkStation/ThinkStation_P3_Tower/ThinkStation_P3_Tower_Spec.pdf",
+    "context": "ThinkStation P3 Tower option"
+  },
+  {
+    "platform": "Desktops",
+    "category": "GPUs",
+    "name": "NVIDIA RTX 5000 Ada Generation",
+    "specs": {
+      "Video memory": "32 GB GDDR6",
+      "Board power": "250 W",
+      "Outputs": "4 × DP 1.4a",
+      "Slot width": "2"
+    },
+    "source": "https://psref.lenovo.com/syspool/Sys/PDF/ThinkStation/ThinkStation_P3_Tower/ThinkStation_P3_Tower_Spec.pdf",
+    "context": "ThinkStation P3 Tower option"
+  },
+  {
+    "platform": "Desktops",
+    "category": "GPUs",
+    "name": "NVIDIA T400 4GB",
+    "specs": {
+      "Video memory": "4 GB GDDR6",
+      "Board power": "40 W",
+      "Outputs": "3 × miniDP 1.4",
+      "Slot width": "1"
+    },
+    "source": "https://psref.lenovo.com/syspool/Sys/PDF/ThinkStation/ThinkStation_P3_Tower/ThinkStation_P3_Tower_Spec.pdf",
+    "context": "ThinkStation P3 Tower option"
+  },
+  {
+    "platform": "Desktops",
+    "category": "GPUs",
+    "name": "NVIDIA T1000 8GB",
+    "specs": {
+      "Video memory": "8 GB GDDR6",
+      "Board power": "50 W",
+      "Outputs": "4 × miniDP 1.4",
+      "Slot width": "1"
+    },
+    "source": "https://psref.lenovo.com/syspool/Sys/PDF/ThinkStation/ThinkStation_P3_Tower/ThinkStation_P3_Tower_Spec.pdf",
+    "context": "ThinkStation P3 Tower option"
+  },
+  {
+    "platform": "Desktops",
+    "category": "GPUs",
+    "name": "NVIDIA RTX A4000",
+    "specs": {
+      "Video memory": "16 GB GDDR6",
+      "Board power": "140 W",
+      "Outputs": "4 × DP 1.4a",
+      "Slot width": "1"
+    },
+    "source": "https://psref.lenovo.com/syspool/Sys/PDF/ThinkStation/ThinkStation_P3_Tower/ThinkStation_P3_Tower_Spec.pdf",
+    "context": "ThinkStation P3 Tower option"
+  },
+  {
+    "platform": "Laptops",
+    "category": "GPUs",
+    "name": "NVIDIA GeForce RTX 4050 Laptop GPU",
+    "specs": {
+      "CUDA cores": "2560",
+      "Boost clock": "1605–2370 MHz",
+      "Video memory": "6 GB",
+      "Architecture": "Ada Lovelace"
+    },
+    "source": "https://www.nvidia.com/en-us/geforce/laptops/40-series/",
+    "context": "Manufacturer specifications"
+  },
+  {
+    "platform": "Laptops",
+    "category": "GPUs",
+    "name": "NVIDIA GeForce RTX 4060 Laptop GPU",
+    "specs": {
+      "CUDA cores": "3072",
+      "Boost clock": "1470–2370 MHz",
+      "Video memory": "8 GB",
+      "Architecture": "Ada Lovelace"
+    },
+    "source": "https://www.nvidia.com/en-us/geforce/laptops/40-series/",
+    "context": "Manufacturer specifications"
+  },
+  {
+    "platform": "Laptops",
+    "category": "GPUs",
+    "name": "NVIDIA GeForce RTX 4070 Laptop GPU",
+    "specs": {
+      "CUDA cores": "4608",
+      "Boost clock": "1230–2175 MHz",
+      "Video memory": "8 GB",
+      "Architecture": "Ada Lovelace"
+    },
+    "source": "https://www.nvidia.com/en-us/geforce/laptops/40-series/",
+    "context": "Manufacturer specifications"
+  },
+  {
+    "platform": "Laptops",
+    "category": "GPUs",
+    "name": "NVIDIA GeForce RTX 4080 Laptop GPU",
+    "specs": {
+      "CUDA cores": "7424",
+      "Boost clock": "1350–2280 MHz",
+      "Video memory": "12 GB",
+      "Architecture": "Ada Lovelace"
+    },
+    "source": "https://www.nvidia.com/en-us/geforce/laptops/40-series/",
+    "context": "Manufacturer specifications"
+  },
+  {
+    "platform": "Laptops",
+    "category": "GPUs",
+    "name": "NVIDIA GeForce RTX 4090 Laptop GPU",
+    "specs": {
+      "CUDA cores": "9728",
+      "Boost clock": "1455–2040 MHz",
+      "Video memory": "16 GB",
+      "Architecture": "Ada Lovelace"
+    },
+    "source": "https://www.nvidia.com/en-us/geforce/laptops/40-series/",
+    "context": "Manufacturer specifications"
+  },
+  {
+    "platform": "Desktops",
+    "category": "GPUs",
+    "name": "NVIDIA GeForce RTX 4060",
+    "specs": {
+      "CUDA cores": "3072",
+      "Base clock": "1.83 GHz",
+      "Boost clock": "2.46 GHz",
+      "Video memory": "8 GB GDDR6",
+      "Architecture": "Ada Lovelace"
+    },
+    "source": "https://www.nvidia.com/en-us/geforce/graphics-cards/40-series/rtx-4060-4060ti/",
+    "context": "Manufacturer specifications"
+  },
+  {
+    "platform": "Laptops",
+    "category": "GPUs",
+    "name": "NVIDIA GeForce MX550",
+    "specs": {
+      "Type": "Discrete",
+      "Memory": "2 GB GDDR6",
+      "API": "DirectX 12"
+    },
+    "source": "https://psref.lenovo.com/syspool/Sys/PDF/ThinkPad/ThinkPad_T14_Gen_3_Intel/ThinkPad_T14_Gen_3_Intel_Spec.pdf",
+    "context": "ThinkPad T14 Gen 3 (Intel) option"
+  },
+  {
+    "platform": "Laptops",
+    "category": "GPUs",
+    "name": "Intel Iris Xe Graphics",
+    "specs": {
+      "Type": "Integrated",
+      "Memory": "Shared",
+      "API": "DirectX 12.1",
+      "Configuration": "Dual-channel memory"
+    },
+    "source": "https://psref.lenovo.com/syspool/Sys/PDF/ThinkPad/ThinkPad_T14_Gen_3_Intel/ThinkPad_T14_Gen_3_Intel_Spec.pdf",
+    "context": "ThinkPad T14 Gen 3 (Intel) option"
+  },
+  {
+    "platform": "Laptops",
+    "category": "SSDs",
+    "name": "ThinkPad Performance NVMe SSD 512 GB",
+    "specs": {
+      "Capacity": "512 GB",
+      "Interface": "PCIe 4.0 ×4",
+      "Protocol": "NVMe",
+      "Size": "M.2 2280",
+      "Security": "Opal 2.0"
+    },
+    "source": "https://psref.lenovo.com/syspool/Sys/PDF/ThinkPad/ThinkPad_T14_Gen_3_Intel/ThinkPad_T14_Gen_3_Intel_Spec.pdf",
+    "context": "ThinkPad T14 Gen 3 (Intel) option"
+  },
+  {
+    "platform": "Laptops",
+    "category": "SSDs",
+    "name": "ThinkPad Performance NVMe SSD 1 TB",
+    "specs": {
+      "Capacity": "1 TB",
+      "Interface": "PCIe 4.0 ×4",
+      "Protocol": "NVMe",
+      "Size": "M.2 2280",
+      "Security": "Opal 2.0"
+    },
+    "source": "https://psref.lenovo.com/syspool/Sys/PDF/ThinkPad/ThinkPad_T14_Gen_3_Intel/ThinkPad_T14_Gen_3_Intel_Spec.pdf",
+    "context": "ThinkPad T14 Gen 3 (Intel) option"
+  },
+  {
+    "platform": "Laptops",
+    "category": "SSDs",
+    "name": "ThinkPad Performance NVMe SSD 2 TB",
+    "specs": {
+      "Capacity": "2 TB",
+      "Interface": "PCIe 4.0 ×4",
+      "Protocol": "NVMe",
+      "Size": "M.2 2280",
+      "Security": "Opal 2.0"
+    },
+    "source": "https://psref.lenovo.com/syspool/Sys/PDF/ThinkPad/ThinkPad_T14_Gen_3_Intel/ThinkPad_T14_Gen_3_Intel_Spec.pdf",
+    "context": "ThinkPad T14 Gen 3 (Intel) option"
+  },
+  {
+    "platform": "Laptops",
+    "category": "RAM",
+    "name": "ThinkPad DDR4 SO-DIMM 8 GB",
+    "specs": {
+      "Capacity": "8 GB",
+      "Format": "DDR4 SO-DIMM",
+      "Speed": "3200 MT/s"
+    },
+    "source": "https://psref.lenovo.com/syspool/Sys/PDF/ThinkPad/ThinkPad_T14_Gen_3_Intel/ThinkPad_T14_Gen_3_Intel_Spec.pdf",
+    "context": "ThinkPad T14 Gen 3 (Intel) option"
+  },
+  {
+    "platform": "Laptops",
+    "category": "RAM",
+    "name": "ThinkPad DDR4 SO-DIMM 16 GB",
+    "specs": {
+      "Capacity": "16 GB",
+      "Format": "DDR4 SO-DIMM",
+      "Speed": "3200 MT/s"
+    },
+    "source": "https://psref.lenovo.com/syspool/Sys/PDF/ThinkPad/ThinkPad_T14_Gen_3_Intel/ThinkPad_T14_Gen_3_Intel_Spec.pdf",
+    "context": "ThinkPad T14 Gen 3 (Intel) option"
+  },
+  {
+    "platform": "Laptops",
+    "category": "RAM",
+    "name": "ThinkPad DDR4 SO-DIMM 32 GB",
+    "specs": {
+      "Capacity": "32 GB",
+      "Format": "DDR4 SO-DIMM",
+      "Speed": "3200 MT/s"
+    },
+    "source": "https://psref.lenovo.com/syspool/Sys/PDF/ThinkPad/ThinkPad_T14_Gen_3_Intel/ThinkPad_T14_Gen_3_Intel_Spec.pdf",
+    "context": "ThinkPad T14 Gen 3 (Intel) option"
+  },
+  {
+    "platform": "Laptops",
+    "category": "SSDs",
+    "name": "Samsung 990 PRO 1TB",
+    "specs": {
+      "Model": "MZ-V9P1T0B/AM",
+      "Capacity": "1 TB",
+      "Interface": "PCIe 4.0 ×4 NVMe",
+      "Size": "M.2 2280",
+      "Sequential read (up to)": "7,450 MB/s",
+      "Sequential write (up to)": "6,900 MB/s",
+      "Random read (4 KB, QD32)": "Up to 1,200,000 IOPS"
+    },
+    "source": "https://www.samsung.com/us/memory-storage/nvme-ssd/990-pro-1tb-nvme-pcie-gen-4-mz-v9p1t0b-am/",
+    "context": "Manufacturer specifications"
+  },
+  {
+    "platform": "Laptops",
+    "category": "Cameras",
+    "name": "Logitech C270 HD Webcam",
+    "specs": {
+      "Resolution": "720p",
+      "Frame rate": "30 fps",
+      "Diagonal field of view": "55°",
+      "Features": "Built-in microphone and auto light correction"
+    },
+    "source": "https://www.logitech.com/en-us/shop/p/c270-hd-webcam.960-000694",
+    "context": "Manufacturer specifications"
+  },
+  {
+    "platform": "Laptops",
+    "category": "Displays",
+    "name": "Dell P2422H",
+    "specs": {
+      "Diagonal": "23.8 inches",
+      "Resolution": "1920 × 1080",
+      "Refresh rate": "60 Hz",
+      "Brightness": "250 cd/m² typical"
+    },
+    "source": "https://dl.dell.com/manuals/all-products/esuprt_electronics_accessories/esuprt_electronics_accessories_monitor/esuprt_monitor_p_series/dell-p2222h-monitor_User%27s-Guide_en-us.pdf#page=15",
+    "context": "Manufacturer specifications"
+  },
+  {
+    "platform": "Laptops",
+    "category": "Pointing devices",
+    "name": "Logitech M185",
+    "specs": {
+      "Connection": "Wireless USB receiver",
+      "Battery": "1 × AA",
+      "Buttons": "3 including scroll wheel"
+    },
+    "source": "https://www.logitech.com/assets/42356/m185-quick-start-guide.pdf",
+    "context": "Manufacturer specifications"
+  },
+  {
+    "platform": "Laptops",
+    "category": "Keyboards",
+    "name": "Logitech K120",
+    "specs": {
+      "Layout": "Full size",
+      "Connection": "Wired USB",
+      "Number pad": "Integrated"
+    },
+    "source": "https://www.logitech.com/en-us/shop/p/k120-usb-standard-computer",
+    "context": "Manufacturer specifications"
+  },
+  {
+    "platform": "Desktops",
+    "category": "SSDs",
+    "name": "ThinkStation onboard NVMe SSD 512 GB",
+    "specs": {
+      "Capacity": "512 GB",
+      "Interface": "PCIe 4.0 ×4",
+      "Protocol": "NVMe",
+      "Size": "M.2 2280",
+      "Security": "Opal 2.0"
+    },
+    "source": "https://psref.lenovo.com/syspool/Sys/PDF/ThinkStation/ThinkStation_P3_Tower/ThinkStation_P3_Tower_Spec.pdf",
+    "context": "ThinkStation P3 Tower option"
+  },
+  {
+    "platform": "Desktops",
+    "category": "SSDs",
+    "name": "ThinkStation onboard NVMe SSD 1 TB",
+    "specs": {
+      "Capacity": "1 TB",
+      "Interface": "PCIe 4.0 ×4",
+      "Protocol": "NVMe",
+      "Size": "M.2 2280",
+      "Security": "Opal 2.0"
+    },
+    "source": "https://psref.lenovo.com/syspool/Sys/PDF/ThinkStation/ThinkStation_P3_Tower/ThinkStation_P3_Tower_Spec.pdf",
+    "context": "ThinkStation P3 Tower option"
+  },
+  {
+    "platform": "Desktops",
+    "category": "SSDs",
+    "name": "ThinkStation onboard NVMe SSD 2 TB",
+    "specs": {
+      "Capacity": "2 TB",
+      "Interface": "PCIe 4.0 ×4",
+      "Protocol": "NVMe",
+      "Size": "M.2 2280",
+      "Security": "Opal 2.0"
+    },
+    "source": "https://psref.lenovo.com/syspool/Sys/PDF/ThinkStation/ThinkStation_P3_Tower/ThinkStation_P3_Tower_Spec.pdf",
+    "context": "ThinkStation P3 Tower option"
+  },
+  {
+    "platform": "Desktops",
+    "category": "SSDs",
+    "name": "ThinkStation onboard NVMe SSD 4 TB",
+    "specs": {
+      "Capacity": "4 TB",
+      "Interface": "PCIe 4.0 ×4",
+      "Protocol": "NVMe",
+      "Size": "M.2 2280",
+      "Security": "Opal 2.0"
+    },
+    "source": "https://psref.lenovo.com/syspool/Sys/PDF/ThinkStation/ThinkStation_P3_Tower/ThinkStation_P3_Tower_Spec.pdf",
+    "context": "ThinkStation P3 Tower option"
+  },
+  {
+    "platform": "Desktops",
+    "category": "RAM",
+    "name": "ThinkStation DDR5 UDIMM 8 GB",
+    "specs": {
+      "Capacity": "8 GB",
+      "Format": "DDR5 UDIMM",
+      "Speed": "Up to 4400 MT/s (population dependent)"
+    },
+    "source": "https://psref.lenovo.com/syspool/Sys/PDF/ThinkStation/ThinkStation_P3_Tower/ThinkStation_P3_Tower_Spec.pdf",
+    "context": "ThinkStation P3 Tower option"
+  },
+  {
+    "platform": "Desktops",
+    "category": "RAM",
+    "name": "ThinkStation DDR5 UDIMM 16 GB",
+    "specs": {
+      "Capacity": "16 GB",
+      "Format": "DDR5 UDIMM",
+      "Speed": "Up to 4400 MT/s (population dependent)"
+    },
+    "source": "https://psref.lenovo.com/syspool/Sys/PDF/ThinkStation/ThinkStation_P3_Tower/ThinkStation_P3_Tower_Spec.pdf",
+    "context": "ThinkStation P3 Tower option"
+  },
+  {
+    "platform": "Desktops",
+    "category": "RAM",
+    "name": "ThinkStation DDR5 UDIMM 32 GB",
+    "specs": {
+      "Capacity": "32 GB",
+      "Format": "DDR5 UDIMM",
+      "Speed": "Up to 4400 MT/s (population dependent)"
+    },
+    "source": "https://psref.lenovo.com/syspool/Sys/PDF/ThinkStation/ThinkStation_P3_Tower/ThinkStation_P3_Tower_Spec.pdf",
+    "context": "ThinkStation P3 Tower option"
+  },
+  {
+    "platform": "Desktops",
+    "category": "SSDs",
+    "name": "Samsung 990 PRO 1TB",
+    "specs": {
+      "Model": "MZ-V9P1T0B/AM",
+      "Capacity": "1 TB",
+      "Interface": "PCIe 4.0 ×4 NVMe",
+      "Size": "M.2 2280",
+      "Sequential read (up to)": "7,450 MB/s",
+      "Sequential write (up to)": "6,900 MB/s",
+      "Random read (4 KB, QD32)": "Up to 1,200,000 IOPS"
+    },
+    "source": "https://www.samsung.com/us/memory-storage/nvme-ssd/990-pro-1tb-nvme-pcie-gen-4-mz-v9p1t0b-am/",
+    "context": "Manufacturer specifications"
+  },
+  {
+    "platform": "Desktops",
+    "category": "Cameras",
+    "name": "Logitech C270 HD Webcam",
+    "specs": {
+      "Resolution": "720p",
+      "Frame rate": "30 fps",
+      "Diagonal field of view": "55°",
+      "Features": "Built-in microphone and auto light correction"
+    },
+    "source": "https://www.logitech.com/en-us/shop/p/c270-hd-webcam.960-000694",
+    "context": "Manufacturer specifications"
+  },
+  {
+    "platform": "Desktops",
+    "category": "Displays",
+    "name": "Dell P2422H",
+    "specs": {
+      "Diagonal": "23.8 inches",
+      "Resolution": "1920 × 1080",
+      "Refresh rate": "60 Hz",
+      "Brightness": "250 cd/m² typical"
+    },
+    "source": "https://dl.dell.com/manuals/all-products/esuprt_electronics_accessories/esuprt_electronics_accessories_monitor/esuprt_monitor_p_series/dell-p2222h-monitor_User%27s-Guide_en-us.pdf#page=15",
+    "context": "Manufacturer specifications"
+  },
+  {
+    "platform": "Desktops",
+    "category": "Pointing devices",
+    "name": "Logitech M185",
+    "specs": {
+      "Connection": "Wireless USB receiver",
+      "Battery": "1 × AA",
+      "Buttons": "3 including scroll wheel"
+    },
+    "source": "https://www.logitech.com/assets/42356/m185-quick-start-guide.pdf",
+    "context": "Manufacturer specifications"
+  },
+  {
+    "platform": "Desktops",
+    "category": "Keyboards",
+    "name": "Logitech K120",
+    "specs": {
+      "Layout": "Full size",
+      "Connection": "Wired USB",
+      "Number pad": "Integrated"
+    },
+    "source": "https://www.logitech.com/en-us/shop/p/k120-usb-standard-computer",
+    "context": "Manufacturer specifications"
+  },
+  {
+    "platform": "Desktops",
+    "category": "Hard drives",
+    "name": "ThinkStation SATA HDD 1 TB",
+    "specs": {
+      "Capacity": "1 TB",
+      "Size": "3.5 inches",
+      "Speed": "7200 RPM",
+      "Interface": "SATA 6 Gb/s"
+    },
+    "source": "https://psref.lenovo.com/syspool/Sys/PDF/ThinkStation/ThinkStation_P3_Tower/ThinkStation_P3_Tower_Spec.pdf",
+    "context": "ThinkStation P3 Tower option"
+  },
+  {
+    "platform": "Desktops",
+    "category": "Hard drives",
+    "name": "ThinkStation SATA HDD 2 TB",
+    "specs": {
+      "Capacity": "2 TB",
+      "Size": "3.5 inches",
+      "Speed": "7200 RPM",
+      "Interface": "SATA 6 Gb/s"
+    },
+    "source": "https://psref.lenovo.com/syspool/Sys/PDF/ThinkStation/ThinkStation_P3_Tower/ThinkStation_P3_Tower_Spec.pdf",
+    "context": "ThinkStation P3 Tower option"
+  },
+  {
+    "platform": "Desktops",
+    "category": "Hard drives",
+    "name": "ThinkStation SATA HDD 4 TB",
+    "specs": {
+      "Capacity": "4 TB",
+      "Size": "3.5 inches",
+      "Speed": "7200 RPM",
+      "Interface": "SATA 6 Gb/s"
+    },
+    "source": "https://psref.lenovo.com/syspool/Sys/PDF/ThinkStation/ThinkStation_P3_Tower/ThinkStation_P3_Tower_Spec.pdf",
+    "context": "ThinkStation P3 Tower option"
+  },
+  {
+    "platform": "Desktops",
+    "category": "Hard drives",
+    "name": "ThinkStation SATA HDD 6 TB",
+    "specs": {
+      "Capacity": "6 TB",
+      "Size": "3.5 inches",
+      "Speed": "7200 RPM",
+      "Interface": "SATA 6 Gb/s"
+    },
+    "source": "https://psref.lenovo.com/syspool/Sys/PDF/ThinkStation/ThinkStation_P3_Tower/ThinkStation_P3_Tower_Spec.pdf",
+    "context": "ThinkStation P3 Tower option"
+  },
+  {
+    "platform": "Desktops",
+    "category": "Motherboards",
+    "name": "ThinkStation P3 W680 system board",
+    "specs": {
+      "Chipset": "Intel W680",
+      "Socket": "LGA1700",
+      "Memory slots": "4 DDR5 DIMMs",
+      "Memory channels": "2",
+      "Maximum RAM": "128 GB",
+      "Onboard M.2 slots": "2"
+    },
+    "source": "https://psref.lenovo.com/syspool/Sys/PDF/ThinkStation/ThinkStation_P3_Tower/ThinkStation_P3_Tower_Spec.pdf",
+    "context": "ThinkStation P3 Tower option"
+  },
+  {
+    "platform": "Laptops",
+    "category": "Motherboards",
+    "name": "ThinkPad T14 Gen 3 Intel system board",
+    "specs": {
+      "Platform": "Intel SoC",
+      "Memory": "Soldered DDR4 + one SO-DIMM slot",
+      "Drive slot": "M.2 2280 PCIe 4.0 ×4",
+      "RAM ceiling": "48 GB with 16 GB soldered"
+    },
+    "source": "https://psref.lenovo.com/syspool/Sys/PDF/ThinkPad/ThinkPad_T14_Gen_3_Intel/ThinkPad_T14_Gen_3_Intel_Spec.pdf",
+    "context": "ThinkPad T14 Gen 3 (Intel) option"
+  },
+  {
+    "platform": "Desktops",
+    "category": "Power supplies",
+    "name": "ThinkStation 500 W Platinum PSU",
+    "specs": {
+      "Output": "500 W",
+      "Mount": "Fixed",
+      "Certification": "80 PLUS Platinum",
+      "Efficiency": "92% listed"
+    },
+    "source": "https://psref.lenovo.com/syspool/Sys/PDF/ThinkStation/ThinkStation_P3_Tower/ThinkStation_P3_Tower_Spec.pdf",
+    "context": "ThinkStation P3 Tower option"
+  },
+  {
+    "platform": "Desktops",
+    "category": "Power supplies",
+    "name": "ThinkStation 750 W Platinum PSU",
+    "specs": {
+      "Output": "750 W",
+      "Mount": "Fixed",
+      "Certification": "80 PLUS Platinum",
+      "Efficiency": "92% listed"
+    },
+    "source": "https://psref.lenovo.com/syspool/Sys/PDF/ThinkStation/ThinkStation_P3_Tower/ThinkStation_P3_Tower_Spec.pdf",
+    "context": "ThinkStation P3 Tower option"
+  },
+  {
+    "platform": "Desktops",
+    "category": "Power supplies",
+    "name": "ThinkStation 1100 W Platinum PSU",
+    "specs": {
+      "Output": "1100 W",
+      "Mount": "Fixed",
+      "Certification": "80 PLUS Platinum",
+      "Efficiency": "92% listed"
+    },
+    "source": "https://psref.lenovo.com/syspool/Sys/PDF/ThinkStation/ThinkStation_P3_Tower/ThinkStation_P3_Tower_Spec.pdf",
+    "context": "ThinkStation P3 Tower option"
+  },
+  {
+    "platform": "Desktops",
+    "category": "Cases",
+    "name": "ThinkStation P3 tower chassis",
+    "specs": {
+      "Volume": "27 L",
+      "Width": "180 mm",
+      "Depth": "370 mm",
+      "Height": "415 mm"
+    },
+    "source": "https://psref.lenovo.com/syspool/Sys/PDF/ThinkStation/ThinkStation_P3_Tower/ThinkStation_P3_Tower_Spec.pdf",
+    "context": "ThinkStation P3 Tower option"
+  },
+  {
+    "platform": "Laptops",
+    "category": "Batteries",
+    "name": "ThinkPad 39.3 Wh battery",
+    "specs": {
+      "Energy": "39.3 Wh",
+      "Chemistry": "Lithium polymer",
+      "Mount": "Integrated",
+      "Rapid charge": "Up to 80% in one hour with 65 W adapter"
+    },
+    "source": "https://psref.lenovo.com/syspool/Sys/PDF/ThinkPad/ThinkPad_T14_Gen_3_Intel/ThinkPad_T14_Gen_3_Intel_Spec.pdf",
+    "context": "ThinkPad T14 Gen 3 (Intel) option"
+  },
+  {
+    "platform": "Laptops",
+    "category": "Batteries",
+    "name": "ThinkPad 52.5 Wh battery",
+    "specs": {
+      "Energy": "52.5 Wh",
+      "Chemistry": "Lithium polymer",
+      "Mount": "Integrated",
+      "Rapid charge": "Up to 80% in one hour with 65 W adapter"
+    },
+    "source": "https://psref.lenovo.com/syspool/Sys/PDF/ThinkPad/ThinkPad_T14_Gen_3_Intel/ThinkPad_T14_Gen_3_Intel_Spec.pdf",
+    "context": "ThinkPad T14 Gen 3 (Intel) option"
+  },
+  {
+    "platform": "Laptops",
+    "category": "Chargers",
+    "name": "ThinkPad 45 W USB-C adapter",
+    "specs": {
+      "Output": "45 W",
+      "Connector": "USB-C",
+      "Protocol": "USB PD 3.0",
+      "Input": "100–240 V, 50–60 Hz"
+    },
+    "source": "https://psref.lenovo.com/syspool/Sys/PDF/ThinkPad/ThinkPad_T14_Gen_3_Intel/ThinkPad_T14_Gen_3_Intel_Spec.pdf",
+    "context": "ThinkPad T14 Gen 3 (Intel) option"
+  },
+  {
+    "platform": "Laptops",
+    "category": "Chargers",
+    "name": "ThinkPad 65 W USB-C adapter",
+    "specs": {
+      "Output": "65 W",
+      "Connector": "USB-C",
+      "Protocol": "USB PD 3.0",
+      "Input": "100–240 V, 50–60 Hz"
+    },
+    "source": "https://psref.lenovo.com/syspool/Sys/PDF/ThinkPad/ThinkPad_T14_Gen_3_Intel/ThinkPad_T14_Gen_3_Intel_Spec.pdf",
+    "context": "ThinkPad T14 Gen 3 (Intel) option"
+  },
+  {
+    "platform": "Laptops",
+    "category": "Displays",
+    "name": "ThinkPad 14-inch WUXGA panel",
+    "specs": {
+      "Diagonal": "14 inches",
+      "Resolution": "1920 × 1200",
+      "Type": "IPS",
+      "Aspect": "16:10",
+      "Brightness": "300 nits",
+      "Contrast": "700:1",
+      "Gamut": "45% NTSC",
+      "Touch": "No"
+    },
+    "source": "https://psref.lenovo.com/syspool/Sys/PDF/ThinkPad/ThinkPad_T14_Gen_3_Intel/ThinkPad_T14_Gen_3_Intel_Spec.pdf",
+    "context": "ThinkPad T14 Gen 3 (Intel) option"
+  },
+  {
+    "platform": "Laptops",
+    "category": "Displays",
+    "name": "ThinkPad 14-inch WUXGA low-power panel",
+    "specs": {
+      "Diagonal": "14 inches",
+      "Resolution": "1920 × 1200",
+      "Type": "IPS",
+      "Aspect": "16:10",
+      "Brightness": "400 nits",
+      "Contrast": "800:1",
+      "Gamut": "100% sRGB",
+      "Touch": "No"
+    },
+    "source": "https://psref.lenovo.com/syspool/Sys/PDF/ThinkPad/ThinkPad_T14_Gen_3_Intel/ThinkPad_T14_Gen_3_Intel_Spec.pdf",
+    "context": "ThinkPad T14 Gen 3 (Intel) option"
+  },
+  {
+    "platform": "Laptops",
+    "category": "Displays",
+    "name": "ThinkPad 14-inch 2.2K panel",
+    "specs": {
+      "Diagonal": "14 inches",
+      "Resolution": "2240 × 1400",
+      "Type": "IPS",
+      "Aspect": "16:10",
+      "Brightness": "300 nits",
+      "Contrast": "1500:1",
+      "Gamut": "100% sRGB",
+      "Touch": "No"
+    },
+    "source": "https://psref.lenovo.com/syspool/Sys/PDF/ThinkPad/ThinkPad_T14_Gen_3_Intel/ThinkPad_T14_Gen_3_Intel_Spec.pdf",
+    "context": "ThinkPad T14 Gen 3 (Intel) option"
+  },
+  {
+    "platform": "Laptops",
+    "category": "Displays",
+    "name": "ThinkPad 14-inch WQUXGA panel",
+    "specs": {
+      "Diagonal": "14 inches",
+      "Resolution": "3840 × 2400",
+      "Type": "IPS",
+      "Aspect": "16:10",
+      "Brightness": "500 nits",
+      "Contrast": "1500:1",
+      "Gamut": "100% DCI-P3",
+      "Touch": "10-point"
+    },
+    "source": "https://psref.lenovo.com/syspool/Sys/PDF/ThinkPad/ThinkPad_T14_Gen_3_Intel/ThinkPad_T14_Gen_3_Intel_Spec.pdf",
+    "context": "ThinkPad T14 Gen 3 (Intel) option"
+  },
+  {
+    "platform": "Laptops",
+    "category": "Keyboards",
+    "name": "ThinkPad T14 backlit keyboard",
+    "specs": {
+      "Rows": "6",
+      "Backlight": "LED",
+      "Spill resistant": "Yes",
+      "Controls": "Multimedia Fn keys"
+    },
+    "source": "https://psref.lenovo.com/syspool/Sys/PDF/ThinkPad/ThinkPad_T14_Gen_3_Intel/ThinkPad_T14_Gen_3_Intel_Spec.pdf",
+    "context": "ThinkPad T14 Gen 3 (Intel) option"
+  },
+  {
+    "platform": "Laptops",
+    "category": "Pointing devices",
+    "name": "ThinkPad UltraNav touchpad",
+    "specs": {
+      "Size": "115 × 61 mm",
+      "Surface": "Mylar",
+      "Input": "Multi-touch"
+    },
+    "source": "https://psref.lenovo.com/syspool/Sys/PDF/ThinkPad/ThinkPad_T14_Gen_3_Intel/ThinkPad_T14_Gen_3_Intel_Spec.pdf",
+    "context": "ThinkPad T14 Gen 3 (Intel) option"
+  },
+  {
+    "platform": "Laptops",
+    "category": "Cameras",
+    "name": "ThinkPad HD camera",
+    "specs": {
+      "Resolution": "720p",
+      "Infrared": "No",
+      "Focus": "Fixed",
+      "Shutter": "Yes"
+    },
+    "source": "https://psref.lenovo.com/syspool/Sys/PDF/ThinkPad/ThinkPad_T14_Gen_3_Intel/ThinkPad_T14_Gen_3_Intel_Spec.pdf",
+    "context": "ThinkPad T14 Gen 3 (Intel) option"
+  },
+  {
+    "platform": "Laptops",
+    "category": "Cameras",
+    "name": "ThinkPad FHD camera",
+    "specs": {
+      "Resolution": "1080p",
+      "Infrared": "No",
+      "Focus": "Fixed",
+      "Shutter": "Yes"
+    },
+    "source": "https://psref.lenovo.com/syspool/Sys/PDF/ThinkPad/ThinkPad_T14_Gen_3_Intel/ThinkPad_T14_Gen_3_Intel_Spec.pdf",
+    "context": "ThinkPad T14 Gen 3 (Intel) option"
+  },
+  {
+    "platform": "Laptops",
+    "category": "Cameras",
+    "name": "ThinkPad FHD + IR camera",
+    "specs": {
+      "Resolution": "1080p",
+      "Infrared": "Yes",
+      "Focus": "Fixed",
+      "Shutter": "Yes"
+    },
+    "source": "https://psref.lenovo.com/syspool/Sys/PDF/ThinkPad/ThinkPad_T14_Gen_3_Intel/ThinkPad_T14_Gen_3_Intel_Spec.pdf",
+    "context": "ThinkPad T14 Gen 3 (Intel) option"
+  },
+  {
+    "platform": "Laptops",
+    "category": "Microphones",
+    "name": "ThinkPad dual microphone array",
+    "specs": {
+      "Microphones": "2",
+      "Pickup": "Far field",
+      "Processing": "Dolby Voice"
+    },
+    "source": "https://psref.lenovo.com/syspool/Sys/PDF/ThinkPad/ThinkPad_T14_Gen_3_Intel/ThinkPad_T14_Gen_3_Intel_Spec.pdf",
+    "context": "ThinkPad T14 Gen 3 (Intel) option"
+  },
+  {
+    "platform": "Laptops",
+    "category": "Speakers",
+    "name": "ThinkPad stereo speakers",
+    "specs": {
+      "Channels": "2",
+      "Power per speaker": "2 W",
+      "Audio": "Dolby Audio"
+    },
+    "source": "https://psref.lenovo.com/syspool/Sys/PDF/ThinkPad/ThinkPad_T14_Gen_3_Intel/ThinkPad_T14_Gen_3_Intel_Spec.pdf",
+    "context": "ThinkPad T14 Gen 3 (Intel) option"
+  },
+  {
+    "platform": "Desktops",
+    "category": "Speakers",
+    "name": "ThinkStation internal speaker",
+    "specs": {
+      "Channels": "1",
+      "Power": "2 W",
+      "Mount": "Internal"
+    },
+    "source": "https://psref.lenovo.com/syspool/Sys/PDF/ThinkStation/ThinkStation_P3_Tower/ThinkStation_P3_Tower_Spec.pdf",
+    "context": "ThinkStation P3 Tower option"
+  },
+  {
+    "platform": "Laptops",
+    "category": "Audio codecs",
+    "name": "Realtek ALC3287",
+    "specs": {
+      "Type": "HD Audio codec",
+      "Integration": "System board"
+    },
+    "source": "https://psref.lenovo.com/syspool/Sys/PDF/ThinkPad/ThinkPad_T14_Gen_3_Intel/ThinkPad_T14_Gen_3_Intel_Spec.pdf",
+    "context": "ThinkPad T14 Gen 3 (Intel) option"
+  },
+  {
+    "platform": "Desktops",
+    "category": "Audio codecs",
+    "name": "Realtek ALC897Q-CG",
+    "specs": {
+      "Type": "HD Audio codec",
+      "Integration": "System board"
+    },
+    "source": "https://psref.lenovo.com/syspool/Sys/PDF/ThinkStation/ThinkStation_P3_Tower/ThinkStation_P3_Tower_Spec.pdf",
+    "context": "ThinkStation P3 Tower option"
+  },
+  {
+    "platform": "Laptops",
+    "category": "Wireless adapters",
+    "name": "Intel AX211",
+    "specs": {
+      "WiFi": "Wi-Fi 6E / 802.11ax",
+      "Streams": "2 × 2",
+      "Bluetooth": "5.1 in platform; 5.2 hardware-ready"
+    },
+    "source": "https://psref.lenovo.com/syspool/Sys/PDF/ThinkPad/ThinkPad_T14_Gen_3_Intel/ThinkPad_T14_Gen_3_Intel_Spec.pdf",
+    "context": "ThinkPad T14 Gen 3 (Intel) option"
+  },
+  {
+    "platform": "Laptops",
+    "category": "Wireless adapters",
+    "name": "Qualcomm NFA725A",
+    "specs": {
+      "WiFi": "Wi-Fi 6E / 802.11ax",
+      "Streams": "2 × 2",
+      "Bluetooth": "5.1 in platform; 5.2 hardware-ready"
+    },
+    "source": "https://psref.lenovo.com/syspool/Sys/PDF/ThinkPad/ThinkPad_T14_Gen_3_Intel/ThinkPad_T14_Gen_3_Intel_Spec.pdf",
+    "context": "ThinkPad T14 Gen 3 (Intel) option"
+  },
+  {
+    "platform": "Laptops",
+    "category": "Cellular modems",
+    "name": "Quectel EM05-G",
+    "specs": {
+      "Network": "LTE",
+      "Category": "4",
+      "Format": "M.2"
+    },
+    "source": "https://psref.lenovo.com/syspool/Sys/PDF/ThinkPad/ThinkPad_T14_Gen_3_Intel/ThinkPad_T14_Gen_3_Intel_Spec.pdf",
+    "context": "ThinkPad T14 Gen 3 (Intel) option"
+  },
+  {
+    "platform": "Laptops",
+    "category": "Cellular modems",
+    "name": "Fibocom L860-GL-16",
+    "specs": {
+      "Network": "LTE",
+      "Category": "16",
+      "Format": "M.2"
+    },
+    "source": "https://psref.lenovo.com/syspool/Sys/PDF/ThinkPad/ThinkPad_T14_Gen_3_Intel/ThinkPad_T14_Gen_3_Intel_Spec.pdf",
+    "context": "ThinkPad T14 Gen 3 (Intel) option"
+  },
+  {
+    "platform": "Laptops",
+    "category": "Ethernet adapters",
+    "name": "Intel I219-LM",
+    "specs": {
+      "Speed": "1 Gb/s",
+      "Port": "RJ-45",
+      "Wake-on-LAN": "Yes",
+      "Platform": "vPro"
+    },
+    "source": "https://psref.lenovo.com/syspool/Sys/PDF/ThinkPad/ThinkPad_T14_Gen_3_Intel/ThinkPad_T14_Gen_3_Intel_Spec.pdf",
+    "context": "ThinkPad T14 Gen 3 (Intel) option"
+  },
+  {
+    "platform": "Desktops",
+    "category": "Optical drives",
+    "name": "ThinkStation slim DVD-ROM drive",
+    "specs": {
+      "Media": "DVD-ROM",
+      "Height": "9 mm",
+      "Installation": "Optional internal drive"
+    },
+    "source": "https://psref.lenovo.com/syspool/Sys/PDF/ThinkStation/ThinkStation_P3_Tower/ThinkStation_P3_Tower_Spec.pdf",
+    "context": "ThinkStation P3 Tower option"
+  },
+  {
+    "platform": "Desktops",
+    "category": "Optical drives",
+    "name": "ThinkStation slim DVD±RW drive",
+    "specs": {
+      "Media": "DVD±RW",
+      "Height": "9 mm",
+      "Installation": "Optional internal drive"
+    },
+    "source": "https://psref.lenovo.com/syspool/Sys/PDF/ThinkStation/ThinkStation_P3_Tower/ThinkStation_P3_Tower_Spec.pdf",
+    "context": "ThinkStation P3 Tower option"
+  },
+  {
+    "platform": "Desktops",
+    "category": "Optical drives",
+    "name": "ThinkStation slim Blu-ray drive",
+    "specs": {
+      "Media": "Blu-ray",
+      "Height": "9 mm",
+      "Installation": "Optional internal drive"
+    },
+    "source": "https://psref.lenovo.com/syspool/Sys/PDF/ThinkStation/ThinkStation_P3_Tower/ThinkStation_P3_Tower_Spec.pdf",
+    "context": "ThinkStation P3 Tower option"
+  },
+  {
+    "platform": "Desktops",
+    "category": "Card readers",
+    "name": "ThinkStation SD card reader",
+    "specs": {
+      "Media": "SD",
+      "Installation": "Optional internal reader"
+    },
+    "source": "https://psref.lenovo.com/syspool/Sys/PDF/ThinkStation/ThinkStation_P3_Tower/ThinkStation_P3_Tower_Spec.pdf",
+    "context": "ThinkStation P3 Tower option"
+  },
+  {
+    "platform": "Desktops",
+    "category": "Storage controllers",
+    "name": "ThinkStation SATA controller",
+    "specs": {
+      "Interface": "SATA 6 Gb/s",
+      "RAID": "0, 1, 10, 5",
+      "Cache": "None",
+      "Installation": "Integrated"
+    },
+    "source": "https://psref.lenovo.com/syspool/Sys/PDF/ThinkStation/ThinkStation_P3_Tower/ThinkStation_P3_Tower_Spec.pdf",
+    "context": "ThinkStation P3 Tower option"
+  },
+  {
+    "platform": "Desktops",
+    "category": "Storage controllers",
+    "name": "ThinkStation NVMe controller",
+    "specs": {
+      "Interface": "PCIe NVMe",
+      "RAID": "0, 1",
+      "Cache": "None",
+      "Installation": "Integrated"
+    },
+    "source": "https://psref.lenovo.com/syspool/Sys/PDF/ThinkStation/ThinkStation_P3_Tower/ThinkStation_P3_Tower_Spec.pdf",
+    "context": "ThinkStation P3 Tower option"
+  },
+  {
+    "platform": "Desktops",
+    "category": "CPU coolers",
+    "name": "Noctua NH-U12S redux",
+    "specs": {
+      "Cooling": "Air tower",
+      "Fan": "NF-P12 redux-1700 PWM",
+      "Fan size": "120 mm",
+      "Warranty": "6 years"
+    },
+    "source": "https://cdn.noctua.at/media/noctua_nh_u12s_redux_infosheet_en_web.pdf",
+    "context": "Manufacturer specifications"
+  },
+  {
+    "platform": "Desktops",
+    "category": "Fans",
+    "name": "Noctua NF-P12 redux-1700 PWM",
+    "specs": {
+      "Size": "120 mm",
+      "Max speed": "1700 RPM",
+      "Max static pressure": "2.83 mm H₂O",
+      "Control": "PWM"
+    },
+    "source": "https://noctua.at/pub/media/blfa_files/infosheet/noctua_nf_p12_redux_1700_pwm_datasheet_en_web.pdf",
+    "context": "Manufacturer specifications"
+  }
+]

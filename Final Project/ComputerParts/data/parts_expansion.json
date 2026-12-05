@@ -1,0 +1,518 @@
+[
+  {
+    "platform": "Desktops",
+    "category": "GPUs",
+    "name": "NVIDIA GeForce RTX 5090",
+    "specs": {
+      "CUDA cores": "21760",
+      "Base clock": "2.01 GHz",
+      "Boost clock": "2.41 GHz",
+      "Video memory": "32 GB GDDR7",
+      "Architecture": "Blackwell"
+    },
+    "source": "https://www.nvidia.com/en-us/geforce/graphics-cards/compare/",
+    "context": "GeForce RTX 50 Series · desktop reference specifications"
+  },
+  {
+    "platform": "Desktops",
+    "category": "GPUs",
+    "name": "NVIDIA GeForce RTX 5080",
+    "specs": {
+      "CUDA cores": "10752",
+      "Base clock": "2.3 GHz",
+      "Boost clock": "2.62 GHz",
+      "Video memory": "16 GB GDDR7",
+      "Architecture": "Blackwell"
+    },
+    "source": "https://www.nvidia.com/en-us/geforce/graphics-cards/compare/",
+    "context": "GeForce RTX 50 Series · desktop reference specifications"
+  },
+  {
+    "platform": "Desktops",
+    "category": "GPUs",
+    "name": "NVIDIA GeForce RTX 5070 Ti",
+    "specs": {
+      "CUDA cores": "8960",
+      "Base clock": "2.3 GHz",
+      "Boost clock": "2.45 GHz",
+      "Video memory": "16 GB GDDR7",
+      "Architecture": "Blackwell"
+    },
+    "source": "https://www.nvidia.com/en-us/geforce/graphics-cards/compare/",
+    "context": "GeForce RTX 50 Series · desktop reference specifications"
+  },
+  {
+    "platform": "Desktops",
+    "category": "GPUs",
+    "name": "NVIDIA GeForce RTX 5070",
+    "specs": {
+      "CUDA cores": "6144",
+      "Base clock": "2.33 GHz",
+      "Boost clock": "2.51 GHz",
+      "Video memory": "12 GB GDDR7",
+      "Architecture": "Blackwell"
+    },
+    "source": "https://www.nvidia.com/en-us/geforce/graphics-cards/compare/",
+    "context": "GeForce RTX 50 Series · desktop reference specifications"
+  },
+  {
+    "platform": "Desktops",
+    "category": "GPUs",
+    "name": "NVIDIA GeForce RTX 5060 Ti",
+    "specs": {
+      "CUDA cores": "4608",
+      "Base clock": "2.41 GHz",
+      "Boost clock": "2.57 GHz",
+      "Video memory": "16 GB or 8 GB GDDR7",
+      "Architecture": "Blackwell"
+    },
+    "source": "https://www.nvidia.com/en-us/geforce/graphics-cards/compare/",
+    "context": "GeForce RTX 50 Series · desktop reference specifications"
+  },
+  {
+    "platform": "Desktops",
+    "category": "GPUs",
+    "name": "NVIDIA GeForce RTX 5060",
+    "specs": {
+      "CUDA cores": "3840",
+      "Base clock": "2.28 GHz",
+      "Boost clock": "2.5 GHz",
+      "Video memory": "8 GB GDDR7",
+      "Architecture": "Blackwell"
+    },
+    "source": "https://www.nvidia.com/en-us/geforce/graphics-cards/compare/",
+    "context": "GeForce RTX 50 Series · desktop reference specifications"
+  },
+  {
+    "platform": "Desktops",
+    "category": "GPUs",
+    "name": "NVIDIA GeForce RTX 5050",
+    "specs": {
+      "CUDA cores": "2560",
+      "Base clock": "2.31 GHz",
+      "Boost clock": "2.57 GHz",
+      "Video memory": "8 GB GDDR6",
+      "Architecture": "Blackwell"
+    },
+    "source": "https://www.nvidia.com/en-us/geforce/graphics-cards/compare/",
+    "context": "GeForce RTX 50 Series · desktop reference specifications"
+  },
+  {
+    "platform": "Laptops",
+    "category": "GPUs",
+    "name": "NVIDIA GeForce RTX 5090 Laptop GPU",
+    "specs": {
+      "CUDA cores": "10496",
+      "Boost clock range": "1597–2160 MHz",
+      "Video memory": "24 GB GDDR7",
+      "Memory bus": "256 bits",
+      "GPU subsystem power": "95–150 W",
+      "Architecture": "Blackwell"
+    },
+    "source": "https://www.nvidia.com/en-us/geforce/laptops/compare/",
+    "context": "GeForce RTX 50 Series · configuration depends on laptop"
+  },
+  {
+    "platform": "Laptops",
+    "category": "GPUs",
+    "name": "NVIDIA GeForce RTX 5080 Laptop GPU",
+    "specs": {
+      "CUDA cores": "7680",
+      "Boost clock range": "1500–2287 MHz",
+      "Video memory": "16 GB GDDR7",
+      "Memory bus": "256 bits",
+      "GPU subsystem power": "80–150 W",
+      "Architecture": "Blackwell"
+    },
+    "source": "https://www.nvidia.com/en-us/geforce/laptops/compare/",
+    "context": "GeForce RTX 50 Series · configuration depends on laptop"
+  },
+  {
+    "platform": "Laptops",
+    "category": "GPUs",
+    "name": "NVIDIA GeForce RTX 5070 Ti Laptop GPU",
+    "specs": {
+      "CUDA cores": "5888",
+      "Boost clock range": "1447–2220 MHz",
+      "Video memory": "12 GB GDDR7",
+      "Memory bus": "192 bits",
+      "GPU subsystem power": "60–115 W",
+      "Architecture": "Blackwell"
+    },
+    "source": "https://www.nvidia.com/en-us/geforce/laptops/compare/",
+    "context": "GeForce RTX 50 Series · configuration depends on laptop"
+  },
+  {
+    "platform": "Laptops",
+    "category": "GPUs",
+    "name": "NVIDIA GeForce RTX 5070 Laptop GPU",
+    "specs": {
+      "CUDA cores": "4608",
+      "Boost clock range": "1425–2347 MHz",
+      "Video memory": "8 or 12 GB GDDR7",
+      "Memory bus": "128 bits",
+      "GPU subsystem power": "50–100 W",
+      "Architecture": "Blackwell"
+    },
+    "source": "https://www.nvidia.com/en-us/geforce/laptops/compare/",
+    "context": "GeForce RTX 50 Series · configuration depends on laptop"
+  },
+  {
+    "platform": "Laptops",
+    "category": "GPUs",
+    "name": "NVIDIA GeForce RTX 5060 Laptop GPU",
+    "specs": {
+      "CUDA cores": "3328",
+      "Boost clock range": "1455–2497 MHz",
+      "Video memory": "8 GB GDDR7",
+      "Memory bus": "128 bits",
+      "GPU subsystem power": "45–100 W",
+      "Architecture": "Blackwell"
+    },
+    "source": "https://www.nvidia.com/en-us/geforce/laptops/compare/",
+    "context": "GeForce RTX 50 Series · configuration depends on laptop"
+  },
+  {
+    "platform": "Laptops",
+    "category": "GPUs",
+    "name": "NVIDIA GeForce RTX 5050 Laptop GPU",
+    "specs": {
+      "CUDA cores": "2560",
+      "Boost clock range": "1500–2662 MHz",
+      "Video memory": "8 GB GDDR7",
+      "Memory bus": "128 bits",
+      "GPU subsystem power": "35–100 W",
+      "Architecture": "Blackwell"
+    },
+    "source": "https://www.nvidia.com/en-us/geforce/laptops/compare/",
+    "context": "GeForce RTX 50 Series · configuration depends on laptop"
+  },
+  {
+    "platform": "Desktops",
+    "category": "CPUs",
+    "name": "AMD Ryzen 9 9950X3D2",
+    "specs": {
+      "Cores": "16",
+      "Threads": "32",
+      "Base clock": "4.3 GHz",
+      "Max boost": "5.6 GHz",
+      "Total L2 + L3 cache": "208 MB",
+      "TDP": "200 W",
+      "Architecture": "Zen 5"
+    },
+    "source": "https://www.amd.com/content/dam/amd/en/documents/corporate/events/ryzen-9000-series-qrg-competitive.pdf",
+    "context": "Ryzen 9000 Series desktop processor"
+  },
+  {
+    "platform": "Desktops",
+    "category": "CPUs",
+    "name": "AMD Ryzen 9 9950X3D",
+    "specs": {
+      "Cores": "16",
+      "Threads": "32",
+      "Base clock": "4.3 GHz",
+      "Max boost": "5.7 GHz",
+      "Total L2 + L3 cache": "144 MB",
+      "TDP": "170 W",
+      "Architecture": "Zen 5"
+    },
+    "source": "https://www.amd.com/content/dam/amd/en/documents/corporate/events/ryzen-9000-series-qrg-competitive.pdf",
+    "context": "Ryzen 9000 Series desktop processor"
+  },
+  {
+    "platform": "Desktops",
+    "category": "CPUs",
+    "name": "AMD Ryzen 9 9950X",
+    "specs": {
+      "Cores": "16",
+      "Threads": "32",
+      "Base clock": "4.3 GHz",
+      "Max boost": "5.7 GHz",
+      "Total L2 + L3 cache": "80 MB",
+      "TDP": "170 W",
+      "Architecture": "Zen 5"
+    },
+    "source": "https://www.amd.com/content/dam/amd/en/documents/corporate/events/ryzen-9000-series-qrg-competitive.pdf",
+    "context": "Ryzen 9000 Series desktop processor"
+  },
+  {
+    "platform": "Desktops",
+    "category": "CPUs",
+    "name": "AMD Ryzen 9 9900X3D",
+    "specs": {
+      "Cores": "12",
+      "Threads": "24",
+      "Base clock": "4.4 GHz",
+      "Max boost": "5.5 GHz",
+      "Total L2 + L3 cache": "140 MB",
+      "TDP": "120 W",
+      "Architecture": "Zen 5"
+    },
+    "source": "https://www.amd.com/content/dam/amd/en/documents/corporate/events/ryzen-9000-series-qrg-competitive.pdf",
+    "context": "Ryzen 9000 Series desktop processor"
+  },
+  {
+    "platform": "Desktops",
+    "category": "CPUs",
+    "name": "AMD Ryzen 9 9900X",
+    "specs": {
+      "Cores": "12",
+      "Threads": "24",
+      "Base clock": "4.4 GHz",
+      "Max boost": "5.6 GHz",
+      "Total L2 + L3 cache": "76 MB",
+      "TDP": "120 W",
+      "Architecture": "Zen 5"
+    },
+    "source": "https://www.amd.com/content/dam/amd/en/documents/corporate/events/ryzen-9000-series-qrg-competitive.pdf",
+    "context": "Ryzen 9000 Series desktop processor"
+  },
+  {
+    "platform": "Desktops",
+    "category": "CPUs",
+    "name": "AMD Ryzen 7 9850X3D",
+    "specs": {
+      "Cores": "8",
+      "Threads": "16",
+      "Base clock": "4.7 GHz",
+      "Max boost": "5.6 GHz",
+      "Total L2 + L3 cache": "104 MB",
+      "TDP": "120 W",
+      "Architecture": "Zen 5"
+    },
+    "source": "https://www.amd.com/content/dam/amd/en/documents/corporate/events/ryzen-9000-series-qrg-competitive.pdf",
+    "context": "Ryzen 9000 Series desktop processor"
+  },
+  {
+    "platform": "Desktops",
+    "category": "CPUs",
+    "name": "AMD Ryzen 7 9800X3D",
+    "specs": {
+      "Cores": "8",
+      "Threads": "16",
+      "Base clock": "4.7 GHz",
+      "Max boost": "5.2 GHz",
+      "Total L2 + L3 cache": "104 MB",
+      "TDP": "120 W",
+      "Architecture": "Zen 5"
+    },
+    "source": "https://www.amd.com/content/dam/amd/en/documents/corporate/events/ryzen-9000-series-qrg-competitive.pdf",
+    "context": "Ryzen 9000 Series desktop processor"
+  },
+  {
+    "platform": "Desktops",
+    "category": "CPUs",
+    "name": "AMD Ryzen 7 9700X",
+    "specs": {
+      "Cores": "8",
+      "Threads": "16",
+      "Base clock": "3.8 GHz",
+      "Max boost": "5.5 GHz",
+      "Total L2 + L3 cache": "40 MB",
+      "TDP": "65 W",
+      "Architecture": "Zen 5"
+    },
+    "source": "https://www.amd.com/content/dam/amd/en/documents/corporate/events/ryzen-9000-series-qrg-competitive.pdf",
+    "context": "Ryzen 9000 Series desktop processor"
+  },
+  {
+    "platform": "Desktops",
+    "category": "CPUs",
+    "name": "AMD Ryzen 5 9600X",
+    "specs": {
+      "Cores": "6",
+      "Threads": "12",
+      "Base clock": "3.9 GHz",
+      "Max boost": "5.4 GHz",
+      "Total L2 + L3 cache": "38 MB",
+      "TDP": "65 W",
+      "Architecture": "Zen 5"
+    },
+    "source": "https://www.amd.com/content/dam/amd/en/documents/corporate/events/ryzen-9000-series-qrg-competitive.pdf",
+    "context": "Ryzen 9000 Series desktop processor"
+  },
+  {
+    "platform": "Desktops",
+    "category": "CPUs",
+    "name": "AMD Ryzen 5 9600",
+    "specs": {
+      "Cores": "6",
+      "Threads": "12",
+      "Base clock": "3.8 GHz",
+      "Max boost": "5.2 GHz",
+      "Total L2 + L3 cache": "38 MB",
+      "TDP": "65 W",
+      "Architecture": "Zen 5"
+    },
+    "source": "https://www.amd.com/content/dam/amd/en/documents/corporate/events/ryzen-9000-series-qrg-competitive.pdf",
+    "context": "Ryzen 9000 Series desktop processor"
+  },
+  {
+    "platform": "Laptops",
+    "category": "CPUs",
+    "name": "AMD Ryzen 7 250",
+    "specs": {
+      "Cores": "8",
+      "Threads": "16",
+      "Base clock": "3.3 GHz",
+      "Max boost": "5.1 GHz",
+      "L2 cache": "8 MB",
+      "L3 cache": "16 MB",
+      "Default TDP": "28 W"
+    },
+    "source": "https://www.amd.com/en/products/processors/laptop/ryzen/200-series/amd-ryzen-7-250.html",
+    "context": "AMD mobile processor"
+  },
+  {
+    "platform": "Laptops",
+    "category": "CPUs",
+    "name": "AMD Ryzen AI 9 HX 370",
+    "specs": {
+      "Cores": "12",
+      "Threads": "24",
+      "Base clock": "2 GHz",
+      "Max boost": "5.1 GHz",
+      "L2 cache": "12 MB",
+      "L3 cache": "24 MB",
+      "Default TDP": "28 W"
+    },
+    "source": "https://www.amd.com/en/products/processors/laptop/ryzen/ai-300-series/amd-ryzen-ai-9-hx-370.html",
+    "context": "AMD mobile processor"
+  },
+  {
+    "platform": "Laptops",
+    "category": "CPUs",
+    "name": "AMD Ryzen AI 9 465",
+    "specs": {
+      "Cores": "10",
+      "Threads": "20",
+      "Base clock": "2 GHz",
+      "Max boost": "5 GHz",
+      "L2 cache": "10 MB",
+      "L3 cache": "24 MB",
+      "Default TDP": "28 W"
+    },
+    "source": "https://www.amd.com/en/support/downloads/drivers.html/processors/ryzen/ryzen-ai-400-series/amd-ryzen-ai-9-465.html",
+    "context": "AMD mobile processor"
+  },
+  {
+    "platform": "Laptops",
+    "category": "CPUs",
+    "name": "Intel Core i9-14900HX",
+    "specs": {
+      "Cores": "24",
+      "Threads": "32",
+      "Max turbo": "5.8 GHz",
+      "Cache": "36 MB Smart Cache",
+      "Base power": "55 W",
+      "Maximum turbo power": "157 W"
+    },
+    "source": "https://www.intel.com/content/www/us/en/products/sku/235995/intel-core-i9-processor-14900hx-36m-cache-up-to-5-80-ghz/specifications.html",
+    "context": "Intel processor specifications"
+  },
+  {
+    "platform": "Laptops",
+    "category": "CPUs",
+    "name": "Intel Core i9-13980HX",
+    "specs": {
+      "Cores": "24",
+      "Threads": "32",
+      "Max turbo": "5.60 GHz",
+      "Cache": "36 MB Smart Cache",
+      "Base power": "55 W",
+      "Maximum turbo power": "157 W"
+    },
+    "source": "https://www.intel.com/content/www/us/en/products/sku/232138/intel-core-i913980hx-processor-36m-cache-up-to-5-60-ghz/specifications.html",
+    "context": "Intel processor specifications"
+  },
+  {
+    "platform": "Laptops",
+    "category": "CPUs",
+    "name": "Intel Core i9-13900HX",
+    "specs": {
+      "Cores": "24",
+      "Threads": "32",
+      "Max turbo": "5.40 GHz",
+      "Cache": "36 MB Smart Cache",
+      "Base power": "55 W",
+      "Maximum turbo power": "157 W"
+    },
+    "source": "https://www.intel.com/content/www/us/en/products/sku/232171/intel-core-i913900hx-processor-36m-cache-up-to-5-40-ghz/specifications.html",
+    "context": "Intel processor specifications"
+  },
+  {
+    "platform": "Laptops",
+    "category": "CPUs",
+    "name": "Intel Core i9-13900H",
+    "specs": {
+      "Cores": "14",
+      "Threads": "20",
+      "Max turbo": "5.40 GHz",
+      "Cache": "24 MB Smart Cache",
+      "Base power": "45 W",
+      "Maximum turbo power": "115 W"
+    },
+    "source": "https://www.intel.com/content/www/us/en/products/sku/232135/intel-core-i913900h-processor-24m-cache-up-to-5-40-ghz/specifications.html",
+    "context": "Intel processor specifications"
+  },
+  {
+    "platform": "Desktops",
+    "category": "CPUs",
+    "name": "Intel Core i9-14900KS",
+    "specs": {
+      "Cores": "24",
+      "Threads": "32",
+      "Max turbo": "6.2 GHz",
+      "Cache": "36 MB Smart Cache",
+      "Base power": "150 W",
+      "Maximum turbo power": "253 W"
+    },
+    "source": "https://www.intel.com/content/www/us/en/products/sku/237504/intel-core-i9-processor-14900ks-36m-cache-up-to-6-20-ghz/specifications.html",
+    "context": "Intel processor specifications"
+  },
+  {
+    "platform": "Desktops",
+    "category": "CPUs",
+    "name": "Intel Core i9-14900",
+    "specs": {
+      "Cores": "24",
+      "Threads": "32",
+      "Max turbo": "5.8 GHz",
+      "Cache": "36 MB Smart Cache",
+      "Base power": "65 W",
+      "Maximum turbo power": "219 W"
+    },
+    "source": "https://www.intel.com/content/www/us/en/products/sku/236793/intel-core-i9-processor-14900-36m-cache-up-to-5-80-ghz/specifications.html",
+    "context": "Intel processor specifications"
+  },
+  {
+    "platform": "Laptops",
+    "category": "CPUs",
+    "name": "Intel Core Ultra 9 275HX",
+    "specs": {
+      "Cores": "24",
+      "Threads": "24",
+      "Max turbo": "5.4 GHz",
+      "Cache": "36 MB Smart Cache",
+      "Base power": "55 W",
+      "Maximum turbo power": "160 W"
+    },
+    "source": "https://www.intel.com/content/www/us/en/products/sku/242293/intel-core-ultra-9-processor-275hx-36m-cache-up-to-5-40-ghz/specifications.html",
+    "context": "Intel processor specifications"
+  },
+  {
+    "platform": "Desktops",
+    "category": "CPUs",
+    "name": "Intel Core Ultra 9 285K",
+    "specs": {
+      "Cores": "24",
+      "Threads": "24",
+      "Max turbo": "5.7 GHz",
+      "Cache": "36 MB Smart Cache",
+      "Base power": "125 W",
+      "Maximum turbo power": "250 W"
+    },
+    "source": "https://www.intel.com/content/www/us/en/products/sku/241060/intel-core-ultra-9-processor-285k-36m-cache-up-to-5-70-ghz/specifications.html",
+    "context": "Intel processor specifications"
+  }
+]
