@@ -1,0 +1,101 @@
+ENGR 221 | Homework 3 | Sorting Algorithms
+Cristofer Rojas | September 25, 2026
+
+Part 1 - Reading the visualizer
+1.2.a  create_new_array builds a Python list with one random integer per slot.
+       randint includes both endpoints, 0 and Preferences.MAX_VAL. The default
+       length is Preferences.NUM_ELEMENTS (20), but the caller can supply another.
+1.2.b  Startup creates an empty list. Pressing S, I, or B calls restart, which
+       creates a fresh list for the selected sort. Pressing R after choosing a
+       sort also generates a fresh list, keeping the same algorithm.
+1.2.c  yield hands two indices to the caller and pauses the sort. The next
+       request continues from that exact point, with the loop variables intact.
+1.2.d  restart stores the generator returned by selection_sort. get_next_step
+       calls next on it once and saves the pair as outer_idx and inner_idx.
+       When no steps remain, it catches StopIteration and clears both highlights.
+1.2.e  draw actually receives three arguments besides self: array, outer_idx,
+       and inner_idx. The last two default to -1, meaning no highlight. Swaps
+       update the shared array in place. After each manual or continuous step,
+       get_next_step updates the indices before the controller calls draw.
+
+Part 2 - Selection sort
+2.2.a  Find the smallest carrot in the unsorted part. Swap it into the first
+       unsorted slot, then repeat on the remaining carrots.
+2.2.b  O(n^2) time in all cases. The inner loop makes n-1 comparisons on the
+       first pass, n-2 on the second, down to zero: n(n-1)/2 altogether.
+2.2.c  O(1) auxiliary space. The indices and the temporarily exchanged values
+       occupy a fixed amount of storage. The generator yields one pair at a time.
+
+Part 3 - Insertion sort
+3.1.a  Treat the first carrot as sorted. Take the next carrot and move it left
+       past larger neighbors until it fits. The sorted prefix is now one longer.
+3.1.b  O(n^2) worst case. On reverse-ordered distinct values, item i moves past
+       all i earlier items. On already ordered input, one neighbor check per
+       new item suffices, giving O(n) time.
+3.1.c  O(1) auxiliary space. The loop tracks two indices and swaps adjacent
+       entries directly in the original list.
+
+Part 4 - Bubble sort
+4.1.a  Compare adjacent carrots from left to right. Swap a pair if the left
+       carrot is larger. The largest remaining carrot reaches the right edge
+       of the unsorted region by the end of the pass.
+4.1.b  O(n^2) time. The loops compare (n-1) + (n-2) + ... + 1 pairs.
+       This version completes those passes even if the input is already sorted.
+4.1.c  O(1) auxiliary space. The indices and the values involved in one swap
+       take the same amount of extra memory regardless of the list length.
+
+4.2    A[i] and A[j] are read before the comparison. The output column shows
+       the list after that iteration. Bubble sort compares A[j] with A[j+1].
+       i    j    A[i]   A[j]   Swap?   print(A)
+       -    -      -      -      -     [8, 1, 4, 2]
+       0    0      8      8     yes    [1, 8, 4, 2]
+       0    1      1      8     yes    [1, 4, 8, 2]
+       0    2      1      8     yes    [1, 4, 2, 8]
+       1    0      4      1     no     [1, 4, 2, 8]
+       1    1      4      4     yes    [1, 2, 4, 8]
+       2    0      4      1     no     [1, 2, 4, 8]
+
+4.3    After i passes, the final i carrots are already the i largest in order.
+       Comparing them again cannot change the result. Subtracting i skips those
+       comparisons. The final order is identical, with fewer repeated printouts.
+
+4.4.a  OpenAI Codex.
+4.4.b  The request was submitted with the assignment PDF and starter ZIP:
+       "can you create a zip satsfying all the requriements of this hw, also dont forget to add commetns to every line of code that you edit or create, for the date use september 25, 2026"
+4.4.c  AI-generated method before adding visualization steps:
+
+    def bubble_sort(self):  # Sort the shared array one adjacent comparison at a time.
+        """Move the largest remaining value to the end of each pass."""  # Bubble sort.
+        n = len(self.array)  # Count the positions to sort.
+        for i in range(n - 1):  # Each pass fixes one more position on the right.
+            for j in range(n - 1 - i):  # Skip the suffix already in final order.
+                if self.array[j] > self.array[j + 1]:  # Equal neighbors stay in their original order.
+                    self.array[j], self.array[j + 1] = self.array[j + 1], self.array[j]  # Move the larger value right.
+
+4.4.d  Yes. It swaps two entries of self.array, creates no new list, and
+       returns no list. The visualizer version yields index pairs.
+4.4.e  Both versions scan left to right, compare neighbors, and shorten the
+       pass by one each time. The Python method uses self.array for A, saves
+       its length in n, and uses tuple assignment for the swap. It omits the
+       pseudocode's print calls. The GUI version highlights comparisons and swaps.
+4.4.f  One change I would consider is tracking whether a pass made any swaps.
+       A pass without a swap proves the list is sorted, so the method could
+       finish early. The submitted version follows the assigned pass counts.
+
+Part 5 - Measured sorting times
+5.3.a-c  Elapsed seconds from get_runtime(), one run per cell, on Windows
+         with CPython 3.12.16. For each size n, the random seed was reset to
+         221 + n before each restart so each algorithm sorted identical values.
+         Timing includes generator steps and excludes list generation and drawing.
+
+         Algorithm           100 items       1,000 items      10,000 items
+         a. Selection       0.00017360        0.01803340        1.80621780
+         b. Insertion       0.00025510        0.02553910        2.67963190
+         c. Bubble          0.00033080        0.03632410        3.98476210
+
+5.3.d  From 1,000 to 10,000 items the measured times grew by about 100x,
+       105x, and 110x, respectively. That is consistent with quadratic growth
+       on these random inputs. Equal worst-case Big O does not predict equal
+       seconds: selection swaps at most once per pass, while bubble sort can
+       swap and yield an extra frame many times per pass. Input order matters
+       too, particularly for insertion sort. Individual timings will vary.
